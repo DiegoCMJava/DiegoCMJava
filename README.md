@@ -34,6 +34,7 @@ Bienvenidos a este repositorio.
 ## Intereses
 ### Programación
 ***Astro, React, SQL, NodeJS, ThreeJS, Database, npm***
+[![Astro](https://astro.badg.es/v2/built-with-astro/large.svg)](https://astro.build)
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
