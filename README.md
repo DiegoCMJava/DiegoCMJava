@@ -32,7 +32,6 @@ Bienvenidos a este repositorio.
 
 ## Intereses
 ### Programación
-![Astro](https://img.shields.io/badge/astro-%23FF5A03.svg?style=for-the-badge&logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
 ![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![ThreeJS](https://img.shields.io/badge/three.js-%23000000.svg?style=for-the-badge&logo=three.js&logoColor=white)
